@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "name": "frontend",
+      "path": "frontend"
+    },
+    {
+      "name": "backend",
+      "path": "backend"
+    },
+    {
+      "name": "docs",
+      "path": "docs"
+    },
+    {
+      "name": ".vscode",
+      "path": ".vscode"
+    }
+  ],
+  "settings": {}
+}

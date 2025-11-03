@@ -1,0 +1,37 @@
+{
+  "name": "knee-detective-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A compact system for assessing and correcting unsafe knee movement patterns using camera feed.",
+  "main": "src/index.tsx",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/camera_utils": "^0.3.0",
+    "@mediapipe/drawing_utils": "^0.3.0",
+    "@mediapipe/pose": "^0.5.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  },
+  "keywords": [
+    "knee",
+    "detection",
+    "sports",
+    "health",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
